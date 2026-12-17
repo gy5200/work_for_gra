@@ -1,0 +1,34 @@
+# resub_ml pruning report summary
+
+design                      gate   K   N     nodes      cuts     calls    pruned prune%   applied  pass_s
+biriscv_core_cut            late   9   2     75217     75180     30617     21410 69.93%       190   0.511
+biriscv_core_cut            late  12   2     74716     74706     31486     27050 85.91%        89   1.771
+epfl_arith_div_cut          late   9   2     40782     40782      4601      3986 86.63%         6   0.057
+epfl_arith_div_cut          late  12   2     40773     40773      4751      4488 94.46%         9   0.112
+epfl_arith_hyp_cut          late   9   2     82189     82189      3006      2164 71.99%       402   0.064
+epfl_arith_hyp_cut          late  12   2     81766     81766      2872      2381 82.90%        50   0.086
+epfl_arith_log2_cut         late   9   2     16888     16888      6066      4910 80.94%         6   0.097
+epfl_arith_log2_cut         late  12   2     16877     16877      5814      5095 87.63%         9   0.219
+epfl_arith_sqrt_cut         late   9   2     19218     19218      2258      1851 81.98%         0   0.036
+epfl_arith_sqrt_cut         late  12   2     19218     19218      2323      2066 88.94%         4   0.073
+epfl_rc_mem_ctrl_cut        late   9   2     45380     45380     18222     13425 73.67%       157   0.310
+epfl_rc_mem_ctrl_cut        late  12   2     44725     44723     19431     16639 85.63%       266   0.573
+opencores_sdcard_fifo_cut   late   9   2    207038    207019    104459    103768 99.34%        20   0.894
+opencores_sdcard_fifo_cut   late  12   2    206962    206944    116857    116194 99.43%        16   1.280
+opencores_tiny_aes_128_cut  late   9   2    193631    193631     72784     61745 84.83%      2722   2.031
+opencores_tiny_aes_128_cut  late  12   2    190774    190774     73915     66730 90.28%       837   2.889
+opencores_tiny_aes_192_cut  late   9   2    220118    220118     82577     69277 83.89%      3674   2.424
+opencores_tiny_aes_192_cut  late  12   2    216327    216327     84862     76722 90.41%      1606   3.243
+opencores_tiny_aes_256_cut  late   9   2    269776    269776    100230     85427 85.23%      4041   2.840
+opencores_tiny_aes_256_cut  late  12   2    265438    265438    102879     93040 90.44%      1651   3.918
+opencores_vga_lcd_cut       late   9   2    103343    103343     44214     43519 98.43%        19   0.787
+opencores_vga_lcd_cut       late  12   2    103266    103266     50462     50113 99.31%        38   0.694
+picorv32_default_cut        late   9   2     15858     15855      6571      5841 88.89%        23   0.056
+picorv32_default_cut        late  12   2     15810     15810      7352      6910 93.99%        15   0.087
+sha256_default_cut          late   9   2     16368     16365      6154      5090 82.71%        27   0.061
+sha256_default_cut          late  12   2     16139     16116      6203      5592 90.15%        40   0.083
+
+# 以下 runtime.log 未找到 resub_ml 剪枝报告：
+#   DE20_opentitan_resub_without_cut/opentitan_without_resub_test_cut/runtime.log
+#   DE30_opentitan_resub_cut/DE30_opentitan_resub_cut_2nd/runtime.log
+#   DE30_opentitan_resub_cut/DE30_opentitan_resub_cut/runtime.log

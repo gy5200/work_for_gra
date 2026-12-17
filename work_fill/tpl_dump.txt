@@ -1,0 +1,627 @@
+   0 Normal                              | 
+   1 Normal                              | 
+   2 Normal                              | 
+   3 Normal                              | 
+   4 Normal                              | 博士/硕士学位论文
+   5 Normal                              | 
+   6 Normal                              | 
+   7 Normal                              | 
+   8 Normal                              | 
+   9 Normal                              | 
+  10 Normal                              | 
+  11 Normal                              | 
+  12 Normal                              | 作者姓名：                                 
+  13 Normal                              | 指导教师：                       
+  14 Normal                              |                                            
+  15 Normal                              | 学位类别：          	       
+  16 Normal                              | 学科专业：                                 
+  17 Normal                              | 培养单位：       
+  18 Normal                              | 
+  19 Normal                              | 
+  20 Normal                              | 
+  21 Normal                              | 年  月
+  22 Normal                              | 
+  23 Normal                              | 
+  24 Normal                              | 
+  25 Normal                              | 
+  26 Normal                              | 
+  27 Normal                              | 
+  28 Normal                              | 
+  29 Normal                              | 
+  30 Normal                              | 
+  31 Normal                              | 
+  32 Normal                              | 
+  33 Normal                              | A dissertation/thesis submitted to
+  34 Normal                              | University of Chinese Academy of Sciences
+  35 Normal                              | in partial fulfillment of the requirement
+  36 Normal                              | for the degree of
+  37 Normal                              | Doctor/Master of 
+  38 Normal                              | in 
+  39 Normal                              | By
+  40 Normal                              | 
+  41 Normal                              | Supervisor: 
+  42 Normal                              | 
+  43 Normal                              | 
+  44 Normal                              | , 
+  45 Normal                              | 
+  46 Normal                              | 
+  47 Normal                              | 
+  48 Normal                              | 
+  49 Normal                              | 
+  50 Normal                              | 中国科学院大学
+  51 Normal                              | 研究生学位论文原创性声明
+  52 Normal                              | 
+  53 Normal                              | 本人郑重声明：所呈交的学位论文是本人在导师的指导下独立进行研究工作所取得的成果。承诺除文中已经注明引用的内容外，本论文不
+  54 Normal                              | 
+  55 Normal                              | 作者签名： 
+  56 Normal                              | 日    期：
+  57 Normal                              | 
+  58 Normal                              | 
+  59 Normal                              | 
+  60 Normal                              | 中国科学院大学
+  61 Normal                              | 学位论文使用授权声明
+  62 Normal                              | 
+  63 Normal                              | 本人完全了解并同意遵守中国科学院大学有关收集、保存和使用学位论文的规定，即中国科学院大学有权按照学术研究公开原则和保护知
+  64 Normal                              | 涉密及延迟公开的学位论文在解密或延迟期后适用本声明。
+  65 Normal                              | 
+  66 Normal                              | 作者签名：                    导师签名：
+  67 Normal                              | 日    期：                    日    期：
+  68 Normal                              | 
+  69 Normal                              | 
+  70 Normal                              | 书脊（此页仅用于制作书脊，不用单独打印放入论文）
+  71 Normal                              | 
+  72 Normal                              | 
+  73 Normal                              | 摘  要
+  74 Normal                              | 
+  75 Normal                              | 关键词：，，，，
+  76 Normal                              | 
+  77 Normal                              | 
+  78 Normal                              | 
+  79 Normal                              | Abstract
+  80 Normal                              | 
+  81 Normal                              | Key Words: ,,,,
+  82 Normal                              | 注（注的内容在最后的论文里需要删除）：英文摘要与中文摘要的内容应一致，在语法、用词上应准确无误。关键词间用逗号分隔。如无
+  83 Normal                              | 
+  84 Normal                              | 
+  85 Normal                              | 
+  86 Normal                              | 目  录
+  87 Normal                              | 						
+  88 toc 1                               | 第1章 绪论	1
+  89 toc 2                               | 1.1	1
+  90 toc 3                               | 1.1.1	1
+  91 toc 3                               | 1.1.2	1
+  92 toc 2                               | 1.2	1
+  93 toc 3                               | 1.2.1	1
+  94 toc 3                               | 1.2.2	1
+  95 toc 2                               | 1.3	1
+  96 toc 3                               | 1.3.1	1
+  97 toc 3                               | 1.3.2	1
+  98 toc 2                               | 1.4	1
+  99 toc 3                               | 1.4.1	1
+ 100 toc 3                               | 1.4.2	2
+ 101 toc 1                               | 第2章	3
+ 102 toc 2                               | 2.1	3
+ 103 toc 3                               | 2.1.1	3
+ 104 toc 2                               | 2.2	3
+ 105 toc 3                               | 2.2.1	3
+ 106 toc 2                               | 2.3	3
+ 107 toc 3                               | 2.3.1	3
+ 108 toc 2                               | 2.4	3
+ 109 toc 3                               | 2.4.1	3
+ 110 toc 1                               | 第3章 论文模板使用说明	5
+ 111 toc 2                               | 3.1 图表模板使用说明	5
+ 112 toc 3                               | 3.1.1 图题注设置和图片插入说明	5
+ 113 toc 3                               | 3.1.2 表题注设置和表插入说明	9
+ 114 toc 2                               | 3.2 公式示例	12
+ 115 toc 2                               | 3.3 常见问题处理	13
+ 116 toc 1                               | 第4章	15
+ 117 toc 2                               | 4.1	15
+ 118 toc 3                               | 4.1.1	15
+ 119 toc 3                               | 4.1.2	15
+ 120 toc 3                               | 4.1.3	15
+ 121 toc 3                               | 4.1.4	15
+ 122 toc 2                               | 4.2	15
+ 123 toc 3                               | 4.2.1	15
+ 124 toc 2                               | 4.3	15
+ 125 toc 1                               | 第5章	16
+ 126 toc 2                               | 5.1	16
+ 127 toc 3                               | 5.1.1	16
+ 128 toc 3                               | 5.1.2	16
+ 129 toc 3                               | 5.1.3	16
+ 130 toc 2                               | 5.2	16
+ 131 toc 3                               | 5.2.1	16
+ 132 toc 2                               | 5.3	16
+ 133 toc 3                               | 5.3.1	16
+ 134 toc 2                               | 5.4	17
+ 135 toc 3                               | 5.4.1	17
+ 136 toc 1                               | 第6章	18
+ 137 toc 2                               | 6.1	18
+ 138 toc 3                               | 6.1.1	18
+ 139 toc 3                               | 6.1.2	18
+ 140 toc 2                               | 6.2	18
+ 141 toc 3                               | 6.2.1	18
+ 142 toc 2                               | 6.3	18
+ 143 toc 3                               | 6.3.1	18
+ 144 toc 2                               | 6.4	18
+ 145 toc 3                               | 6.4.1	19
+ 146 toc 1                               | 参考文献	21
+ 147 toc 1                               | 附录 	23
+ 148 toc 1                               | 附录一 	25
+ 149 toc 1                               | 附录二 	27
+ 150 toc 1                               | 致谢	29
+ 151 toc 1                               | 作者简历及攻读学位期间发表的学术论文与其他相关学术成果	31
+ 152 Normal                              | 
+ 153 Normal                              | 
+ 154 Normal                              | 
+ 155 Normal                              | 
+ 156 Normal                              | 
+ 157 Normal                              | 
+ 158 Normal                              | 
+ 159 Normal                              | 
+ 160 Normal                              | 
+ 161 Normal                              | 
+ 162 Normal                              | 
+ 163 Normal                              | 
+ 164 Normal                              | 
+ 165 Normal                              | 
+ 166 Normal                              | 
+ 167 Normal                              | 
+ 168 Normal                              | 
+ 169 Normal                              | 
+ 170 Normal                              | 
+ 171 Normal                              | 
+ 172 Normal                              | 
+ 173 Normal                              | 
+ 174 Normal                              | 
+ 175 Normal                              | 
+ 176 Normal                              | 
+ 177 Normal                              | 
+ 178 Normal                              | 
+ 179 Normal                              | 
+ 180 Normal                              | 
+ 181 Normal                              | 
+ 182 Normal                              | 
+ 183 Normal                              | 
+ 184 Normal                              | 
+ 185 Normal                              | 
+ 186 Normal                              | 
+ 187 Normal                              | 
+ 188 Normal                              | 
+ 189 Normal                              | 
+ 190 Normal                              | 
+ 191 Normal                              | 
+ 192 Normal                              | 
+ 193 Normal                              | 
+ 194 Normal                              | 
+ 195 Normal                              | 
+ 196 Normal                              | 
+ 197 Normal                              | 
+ 198 Normal                              | 
+ 199 Normal                              | 
+ 200 Normal                              | 
+ 201 Normal                              | 
+ 202 Normal                              | 
+ 203 Normal                              | 
+ 204 Normal                              | 
+ 205 Normal                              | 
+ 206 Normal                              | 
+ 207 Normal                              | 
+ 208 Normal                              | 
+ 209 Normal                              | 
+ 210 Normal                              | 
+ 211 Normal                              | 图目录
+ 212 table of figures                    | 图3-1 点选插入题注	5
+ 213 table of figures                    | 图3-2 新建标签	6
+ 214 table of figures                    | 图3-3 新建图标签	6
+ 215 table of figures                    | 图3-4 设置图标签格式	6
+ 216 table of figures                    | 图3-5 	7
+ 217 table of figures                    | 图3-6 图修改位置	7
+ 218 table of figures                    | 图3-7 点选插入新图序	8
+ 219 table of figures                    | 图3-8 添加新图序	8
+ 220 table of figures                    | 图3-9 删除多余空格	9
+ 221 table of figures                    | 图3-10 表修改位置	10
+ 222 table of figures                    | 图3-11 点选插入新表序	10
+ 223 table of figures                    | 图3-12 添加新表序	11
+ 224 table of figures                    | 图3-13 错误序号的二级标题	13
+ 225 table of figures                    | 图3-14 重新调整编号	14
+ 226 Normal                              | 
+ 227 Normal                              | 表目录
+ 228 table of figures                    | 表3-1 	9
+ 229 table of figures                    | 表3-2 	11
+ 230 table of figures                    | 表3-3 续表表格示例	11
+ 231 table of figures                    | 表3-4 表格示例	12
+ 232 table of figures                    | 表3-5 表格示例1	12
+ 233 table of figures                    | 表3-6 表格示例2	12
+ 234 Caption                             | 
+ 235 Normal                              | 
+ 236 Normal                              | 
+ 237 Normal                              | 
+ 238 Normal                              | 
+ 239 Normal                              | 
+ 240 Normal                              | 
+ 241 Normal                              | 
+ 242 Normal                              | 
+ 243 Normal                              | 
+ 244 Normal                              | 
+ 245 Normal                              | 
+ 246 Normal                              | 
+ 247 Heading 1                           |   绪论
+ 248 Heading 2        num(1,24)          |   
+ 249 Normal                              | 
+ 250 Heading 3                           |   
+ 251 Normal                              | 
+ 252 Heading 3                           |   
+ 253 Normal                              | 
+ 254 Heading 2        num(1,24)          |   
+ 255 Normal                              | 
+ 256 Heading 3                           |   
+ 257 Normal                              | 
+ 258 Heading 3                           |   
+ 259 Normal                              | 
+ 260 Heading 2        num(1,24)          |   
+ 261 Normal                              | 
+ 262 Heading 3                           |   
+ 263 Normal                              | 
+ 264 Heading 3                           |   
+ 265 Normal                              | 
+ 266 Heading 2        num(1,24)          |   
+ 267 Normal                              | 
+ 268 Heading 3                           |   
+ 269 Normal                              | 
+ 270 Heading 3                           |   
+ 271 Normal                              | 
+ 272 Heading 4                           |   
+ 273 Normal                              | 
+ 274 Normal                              | 
+ 275 Normal                              | 
+ 276 Normal                              | 
+ 277 Heading 1                           |   
+ 278 Heading 2        num(1,25)          |   
+ 279 Normal                              | 
+ 280 Heading 3                           |   
+ 281 Normal                              | 
+ 282 Heading 4                           |   
+ 283 Normal                              | 
+ 284 Heading 2                           |   
+ 285 Normal                              | 
+ 286 Heading 3                           |   
+ 287 Normal                              | 
+ 288 Heading 4                           |   
+ 289 Normal                              | 
+ 290 Heading 2                           |   
+ 291 Normal                              | 
+ 292 Heading 3                           |   
+ 293 Normal                              | 
+ 294 Heading 4                           |   
+ 295 Normal                              | 
+ 296 Heading 2                           |   
+ 297 Normal                              | 
+ 298 Heading 3                           |   
+ 299 Normal                              | 
+ 300 Heading 4                           |   
+ 301 Normal                              | 
+ 302 Normal                              | 
+ 303 Normal                              | 
+ 304 Normal                              | 
+ 305 Normal                              | 
+ 306 Normal                              | 
+ 307 Normal                              | 
+ 308 Normal                              | 
+ 309 Normal                              | 
+ 310 Normal                              | 
+ 311 Normal                              | 
+ 312 Normal                              | 
+ 313 Normal                              | 
+ 314 Normal                              | 
+ 315 Normal                              | 
+ 316 Normal                              | 
+ 317 Normal                              | 
+ 318 Normal                              | 
+ 319 Normal                              | 
+ 320 Normal                              | 
+ 321 Normal                              | 
+ 322 Normal                              | 
+ 323 Normal                              | 
+ 324 Normal                              | 
+ 325 Heading 1                           |   论文模板使用说明
+ 326 Heading 2        num(1,18)          |   图表模板使用说明
+ 327 Normal                              | 本章节主要介绍图表模板的使用，请各位同学认真阅读，熟悉后可正确插入图表和生成图表目录。关于图表的插入和目录生成方法，只能
+ 328 Heading 3                           |   图题注设置和图片插入说明
+ 329 Heading 4                           |   图题注设置
+ 330 Normal                              | 本节介绍图题注的设置，阅读3.1.1.2之前，请先认真阅读本节。
+ 331 Normal                              | （1）选择“引用”→选择“插入题注”。
+ 332 List Paragraph                      | 
+ 333 Caption                             | 图3-1  点选插入题注
+ 334 Normal                              | Figure 3-1  
+ 335 Normal                              | 注：
+ 336 Normal                              | （2）选择“新建标签”。
+ 337 List Paragraph                      | 
+ 338 Caption                             | 图3-2  新建标签
+ 339 Normal                              | Figure 3-2  
+ 340 Normal                              | 注：
+ 341 Normal                              | （3）标签内容输入“图”→选择“确定”。
+ 342 List Paragraph                      | 
+ 343 Caption                             | 图3-3  新建图标签
+ 344 Normal                              | Figure 3-3   
+ 345 Normal                              | 注：
+ 346 Normal                              | （4）选择“编号”，设置内容必须全部和红框中一致，选择“确定”。
+ 347 List Paragraph                      | 
+ 348 Caption                             | 图3-4  设置图标签格式
+ 349 Normal                              | Figure 3-4  
+ 350 Normal                              | 注：必须全部和红框中一致。
+ 351 Heading 4                           |   图片插入说明
+ 352 Normal                              | 图片要求：图片一般设为高6cm×宽8cm，如图3-5所示，高、宽可根据图片量及排版需要按比例缩放。但是，为了截图的展示效
+ 353 annotation text                     | 为了方便图目录的生成，添加新图、中英文图序和图题、图注的方式可以参考下方步骤。您也可以选择其他合适的方案。
+ 354 Normal                              | （1）复制下图图3-5的图片、中英文图序和图题、图注，保留原格式粘贴到新图应在的位置。
+ 355 List Paragraph                      | 
+ 356 Caption                             | 图3-5  
+ 357 Normal                              | Figure 3-5  
+ 358 Normal                              | 注：
+ 359 Normal                              | （2）分别输入中文图题和英文图题，删除复制过来的旧的中文图序。
+ 360 List Paragraph                      |  
+ 361 Caption                             | 图3-6  图修改位置
+ 362 Normal                              | Figure 3-6  
+ 363 Normal                              | 注：在要添加新图序的红框处点击鼠标，然后看图3-7的操作。
+ 364 Normal                              | （3）选择“引用”→选择“插入题注”，如图3-7所示插入新图序。
+ 365 List Paragraph                      | 
+ 366 Caption                             | 图3-7  点选插入新图序
+ 367 Normal                              | Figure 3-7  
+ 368 Normal                              | 注：
+ 369 Normal                              | （4）所有内容不需改动，标签行显示“图”，直接选择“确定”，将自动显示新的中文图序。英文图序需要根据新的中文图序进行手动
+ 370 List Paragraph                      |  
+ 371 Caption                             | 图3-8  添加新图序
+ 372 Normal                              | Figure 3-8  
+ 373 Normal                              | 注：
+ 374 Normal                              | （5）去除中文“图”和编号之间多余的空格（绿色圈处），英文Figure和编号之间保留一个空格。中英文的图序和图题文字之间
+ 375 List Paragraph                      |  
+ 376 Caption                             | 图3-9  删除多余空格
+ 377 Normal                              | Figure 3-9  
+ 378 Normal                              | 注：
+ 379 Normal                              | （6）图添加好后，可以在图目录处，点击鼠标右键，选择“更新域”→选择“更新整个目录”→选择“确定”。
+ 380 Heading 3                           |   表题注设置和表插入说明
+ 381 Heading 4                           |   表题注设置
+ 382 Normal                              | 设置可查看3.1.1.1，只须把其中的标签内容改成“表”即可。
+ 383 Heading 4                           |   表插入说明
+ 384 Normal                              | 为了方便表目录的生成，添加新表格、中英文表序和表题、表注的方式可以参考下方步骤。您也可以选择其他合适的方案。
+ 385 Normal                              | （1）复制下表表3-1的表格、中英文表序和表题、表注，如果表格内容在一个页面上显示不完整需要使用续表，则需要把续表的表格
+ 386 Caption                             | 表3-1  
+ 387 Normal                              | Table 3-1  
+ 388 Normal                              | 表3-1  （续表）
+ 389 Normal                              | Table 3-1  (continued)
+ 390 Normal                              | 注：
+ 391 Normal                              | （2）分别输入中文表题和英文表题，删除复制过来的旧的中文表序。
+ 392 List Paragraph                      |  
+ 393 Caption                             | 图3-10  表修改位置
+ 394 Normal                              | Figure 3-10  
+ 395 Normal                              | 注：在要添加新表序的红框处点击鼠标，然后看图3-11的操作。
+ 396 Normal                              | （3）选择“引用”→选择“插入题注”，如图3-11所示插入新表序。
+ 397 List Paragraph                      | 
+ 398 Caption                             | 图3-11  点选插入新表序
+ 399 Normal                              | Figure 3-11  
+ 400 Normal                              | 注：
+ 401 Normal                              | （4）所有内容不需改动，标签行显示“表”，直接选择“确定”，将自动显示新的中文表序。英文表序和续表的中英文表序需要根据新
+ 402 List Paragraph                      | 
+ 403 Caption                             | 图3-12  添加新表序
+ 404 Normal                              | Figure 3-12  
+ 405 Normal                              | 注：关于表的题注添加操作和图是基本一样的。如果没有正常的添加题注的话会导致图表目录的异常，所以务必认真阅读这个部分。
+ 406 Normal                              | （5）表添加好后，可以在表目录处，点击鼠标右键，选择“更新域”→选择“更新整个目录”→选择“确定”。
+ 407 Heading 4                           |   表格示例
+ 408 Caption                             | 表3-2  
+ 409 Normal                              | Table 3-2  
+ 410 Normal                              | 注： 
+ 411 Caption                             | 表3-3  续表表格示例
+ 412 Normal                              | Table 3-3  
+ 413 Caption                             | 表3-3  续表表格示例（续表）
+ 414 Normal                              | Table 3-3   (continued)
+ 415 Normal                              | 注：表在一个页面上显示不完整的时候要参考如上格式做出续表。
+ 416 Caption                             | 表3-4  表格示例
+ 417 Normal                              | Table 3-4  
+ 418 Normal                              | 注：
+ 419 Caption                             | 表3-5  表格示例1
+ 420 Normal                              | Table 3-5  
+ 421 Normal                              | 注：
+ 422 Caption                             | 表3-6  表格示例2
+ 423 Normal                              | Table 3-6  
+ 424 Normal                              | 注：
+ 425 Heading 2        num(1,18)          |   公式示例
+ 426 Normal                              | 公式说明：论文中的表达式需另行起，原则上应居中。若有两个以上的表达式，应从“1”开始的阿拉伯数字进行编号，并将编号置于括
+ 427 Normal                              | 公式正文示例：
+ 428 Normal                         MATH | 在给定类变量的情况下，贝叶斯定理表明了特征向量与y之间的对应关系为如下公式3-1:
+ 429 Normal                         MATH |                 (3-1)
+ 430 Normal                         MATH | 可以使用最大后验估计(MAP)来估计和，是类在训练集中的出现频率。不同的朴素贝叶斯分类器主要的区别在于他们服从的分布假设
+ 431 Heading 2        num(1,18)          |   常见问题处理
+ 432 Normal                              | 标题序号不对，现象如下：
+ 433 List Paragraph                      | 
+ 434 Caption                             | 图3-13  错误序号的二级标题
+ 435 Normal                              | Figure 3-13  
+ 436 Normal                              | 注：
+ 437 List Paragraph                      | 在红框处点击，然后依次选择“开始页面”→“多级列表”→“定义新的多级列表”。如图3-14所示，修改红框处的起始编号为“1
+ 438 Caption                             | 图3-14  重新调整编号
+ 439 Normal                              | Figure 3-14  
+ 440 Normal                              | 注：
+ 441 Normal                              | 
+ 442 Heading 1                           |   
+ 443 Heading 2        num(1,23)          |   
+ 444 Normal                              | 
+ 445 Heading 3                           |   
+ 446 Normal                              | 
+ 447 Heading 4                           |   
+ 448 Normal                              | 
+ 449 Heading 3                           |   
+ 450 Normal                              | 
+ 451 Heading 3                           |   
+ 452 Normal                              | 
+ 453 Heading 3                           |   
+ 454 Normal                              | 
+ 455 Heading 2                           |   
+ 456 Normal                              | 
+ 457 Heading 3                           |   
+ 458 Normal                              | 
+ 459 Heading 4                           |   
+ 460 Normal                              | 
+ 461 Heading 2                           |   
+ 462 Normal                              | 
+ 463 Normal                              | 
+ 464 Normal                              | 
+ 465 Normal                              | 
+ 466 Normal                              | 
+ 467 Heading 1                           |   
+ 468 Heading 2        num(1,16)          |   
+ 469 Normal                              | 
+ 470 Heading 3                           |   
+ 471 Normal                              | 
+ 472 Heading 4                           |   
+ 473 Normal                              | 
+ 474 Heading 3                           |   
+ 475 Normal                              | 
+ 476 Heading 3                           |   
+ 477 Normal                              | 
+ 478 Heading 2                           |   
+ 479 Normal                              | 
+ 480 Heading 3                           |   
+ 481 Normal                              | 
+ 482 Heading 4                           |   
+ 483 Normal                              | 
+ 484 Heading 2                           |   
+ 485 Normal                              | 
+ 486 Heading 3                           |   
+ 487 Normal                              | 
+ 488 Heading 4                           |   
+ 489 Normal                              | 
+ 490 Normal                              | 
+ 491 Heading 2                           |   
+ 492 Normal                              | 
+ 493 Heading 3                           |   
+ 494 Normal                              | 
+ 495 Heading 4                           |   
+ 496 Normal                              | 
+ 497 Normal                              | 
+ 498 Heading 1                           |   
+ 499 Heading 2        num(1,17)          |   
+ 500 Normal                              | 
+ 501 Heading 3                           |   
+ 502 Normal                              | 
+ 503 Heading 4                           |   
+ 504 Normal                              | 
+ 505 Heading 3                           |   
+ 506 Normal                              | 
+ 507 Heading 2                           |   
+ 508 Normal                              | 
+ 509 Heading 3                           |   
+ 510 Normal                              | 
+ 511 Heading 4                           |   
+ 512 Normal                              | 
+ 513 Heading 2                           |   
+ 514 Normal                              | 
+ 515 Heading 3                           |   
+ 516 Normal                              | 
+ 517 Heading 4                           |   
+ 518 Normal                              | 
+ 519 Heading 2                           |   
+ 520 Normal                              | 
+ 521 Heading 3                           |   
+ 522 Normal                              | 
+ 523 Heading 4                           |   
+ 524 Normal                              | 
+ 525 Normal                              | 
+ 526 Normal                              | 
+ 527 Normal                              | 
+ 528 Normal                              | 
+ 529 Heading 1        num(0,0)           | 参考文献
+ 530 Normal                              | 著录格式（GB/T7714—2015）：
+ 531 Normal                              | 主要责任者. 题名: 其他题名信息[文献类型标识/文献载体标识]. 其他责任者. 版本项. 出版地: 出版者, 出版年:
+ 532 Normal                              | 
+ 533 Normal                              | （顺序编码制）示例：
+ 534 Normal                              | 正文: ××××[2]，×××[70,83]×××，×××[255-256]×××，×××[258]63×××，×××[
+ 535 Normal                              | 
+ 536 Normal                              | 普通图书：
+ 537 Normal           num(0,1)           | 李祥浩. 青藏高原东缘环境与生态[M]. 成都: 四川大学出版社, 2002: 20.
+ 538 Normal           num(0,1)           | 赵耀东. 新时代的工业工程师[M/OL]. 台北: 天下文化出版社, 1998[1998-09-26]. http://
+ 539 Normal                              | 论文集、会议集：
+ 540 Normal           num(0,1)           | 辛希孟. 信息技术与信息服务国际研讨会论文集: A集[C]. 北京: 中国社会科学出版社, 1994.
+ 541 Normal           num(0,1)           | 中国职工教育研究会. 职工教育研究论文集[G]. 北京: 人民教育出版社, 1985.
+ 542 Normal                              | 报告：
+ 543 Normal           num(0,1)           | 中华人民共和国国务院新闻办公室. 国防白皮书: 中国武装力量的多样化运用[R/OL]. (2013-04-16)[201
+ 544 Normal           num(0,1)           | World Health Organization. Factors regulating the immune res
+ 545 Normal                              | 学位论文：
+ 546 Normal           num(0,1)           | 林钰婷. 台产攀蜥属之细胞遗传研究[D]. 台湾: 台湾师范大学生命科学研究所, 2006.
+ 547 Normal                              | 专利文献：
+ 548 Normal           num(0,1)           | 张凯军. 轨道火车及高速轨道火车紧急安全制动辅助装置: 201220158825.2[P]. 2012-04-05.
+ 549 Normal                              | 标准文献：
+ 550 Normal           num(0,1)           | 全国信息与文献标准化技术委员会. 文献著录: 第4部分非书资料: GB/T 3792.4-2009[S]. 北京: 中国
+ 551 Normal                              | 专著中析出文献：
+ 552 Normal           num(0,1)           | 宋史卷三: 本纪第三[M]//宋史: 第1册. 北京: 中华书局, 1977: 49.
+ 553 Normal                              | 报纸中析出文献：
+ 554 Normal           num(0,1)           | 丁文详. 数字革命与竞争国际化[N]. 中国青年报, 2000-11-20(15).
+ 555 Normal                              | 档案资源：
+ 556 Normal           num(0,1)           | 中国第一历史档案馆, 辽宁省档案馆. 中国明朝档案总汇[A]. 桂林: 广西师范大学出版社, 2021.
+ 557 Normal                              | 期刊：
+ 558 Normal           num(0,1)           | 李炳穆. 韩国图书馆法[J]. 图书情报工作, 2008, 52(6): 6-21.
+ 559 Normal           num(0,1)           | Bravo H, Olavarria J, Torrealba F. Comparative study of visu
+ 560 Normal                              | 电子资源：
+ 561 Normal           num(0,1)           | 萧钰. 出版业信息化迈入快车道[EB/OL]. (2001-12-19)[2002-04-15]. http://www
+ 562 Normal           num(0,1)           | Online Computer Library Center, Inc. History of OCLC[EB/OL].
+ 563 Normal                              | 
+ 564 Normal                              | （著者—出版年制）示例： 
+ 565 Normal                              | 正文: ××××(裴丽生，1981)2-10，××××刘彻东(1998)×××，×××××(Simon & Feenbe
+ 566 Normal                              | 
+ 567 Normal                              | 裴丽生, 1981. 在中国科协学术期刊编辑工作经验交流会上的讲话[C]//中国科学技术协会. 中国科协学术期刊编辑工作
+ 568 Normal                              | 刘彻东, 1998. 中国的青年刊物[J]. 中国出版(5): 38-39.
+ 569 Normal                              | Simon D, Feenberg J, 2003. Invisible Colleges[M]. Chicago: U
+ 570 Normal                              | Wang, 2010. The need for international history[J]. College a
+ 571 Normal                              | 
+ 572 Normal                              | 
+ 573 Heading 1        num(0,0)           | 附录  
+ 574 Normal                              | 
+ 575 Normal                              | 如果存在多个附录则删除该页，保留“附录一”，“附录二”等，其中“附录”二字（多个附录则为“附录一”等）与题名间空一个汉字
+ 576 Normal                              | 
+ 577 Normal                              | 
+ 578 Heading 1        num(0,0)           | 附录一  
+ 579 Normal                              | 
+ 580 Normal                              | 如没有附录一删除该页
+ 581 Normal                              | 
+ 582 Normal                              | 
+ 583 Normal                              | 
+ 584 Heading 1        num(0,0)           | 附录二  
+ 585 Normal                              | 
+ 586 Normal                              | 如没有附录二删除该页
+ 587 Normal                              | 
+ 588 Normal                              | 
+ 589 Normal                              | 
+ 590 Heading 1        num(0,0)           | 致  谢
+ 591 Normal                              | 
+ 592 Normal                              |                                                 年月
+ 593 Normal                              | 
+ 594 Normal                              | 
+ 595 Normal                              | 
+ 596 Normal                              | 
+ 597 Normal                              | 
+ 598 Normal                              | 
+ 599 Normal                              | 
+ 600 Normal                              | 
+ 601 Normal                              | 
+ 602 Normal                              | 
+ 603 Heading 1        num(0,0)           | 作者简历及攻读学位期间发表的学术论文与其他相关学术成果
+ 604 Normal                              | 作者简历： 
+ 605 Normal                              | 年月——年月，在获得学士学位。
+ 606 Normal                              | 年月——年月，在获得硕士学位。
+ 607 Normal                              | 年月——年月，在攻读博士/硕士学位。
+ 608 Normal                              | 工作经历：
+ 609 Normal                              | 年月——年月，在任。
+ 610 Normal                              | 已发表（或正式接受）的学术论文：（书写格式同参考文献）
+ 611 Normal                              | 
+ 612 Normal                              | 申请或已获得的专利：（书写格式同参考文献，无专利时此项不必列出）
+ 613 Normal                              | 
+ 614 Normal                              | 参加的研究项目及获奖情况：
+ 615 Normal                              | 
+ 616 Normal                              | 
+ 617 Normal                              | 
+ 618 Normal                              | 
+ 619 Normal                              | 
+ 620 Normal                              | 
+ 621 Normal                              | 
+ 622 Normal                              | 
+ 623 Normal                              | 
+ 624 Normal                              | 
+ 625 Normal                              | 
+ 626 Normal                              | 

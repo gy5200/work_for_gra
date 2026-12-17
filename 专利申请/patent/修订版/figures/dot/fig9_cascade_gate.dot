@@ -1,0 +1,22 @@
+digraph G {
+  graph [rankdir=TB bgcolor=white pad=0.12 nodesep=0.30 ranksep=0.26 splines=true fontname="Noto Serif CJK SC"];
+  node [shape=box style=filled fillcolor=white color=black fontcolor=black fontname="Noto Serif CJK SC" fontsize=13 penwidth=1.1];
+  edge [color=black fontcolor=black fontname="Noto Serif CJK SC" fontsize=11 penwidth=1.0 arrowsize=0.65];
+  a [label="到达后置门控的割", shape=ellipse];
+  g1 [label="第一级：中间状态特征，\n第一级树模型判断"];
+  d1 [label="第一级判断为低收益？", shape=diamond];
+  skip [label="跳过剩余深度搜索"];
+  cx [label="采集上下文特征\n（最大无扇出锥外部引用、\n侧输入扇出、主输出扇出）"];
+  g2 [label="第二级：中间状态特征和上下文特征，\n第二级树模型判断"];
+  d2 [label="第二级判断为低收益？", shape=diamond];
+  skip2 [label="跳过剩余深度搜索"];
+  run [label="两级均判断为非低收益：\n执行剩余深度搜索"];
+  a -> g1;
+  g1 -> d1;
+  d1 -> skip [label="是"];
+  d1 -> cx [label="否"];
+  cx -> g2;
+  g2 -> d2;
+  d2 -> skip2 [label="是"];
+  d2 -> run [label="否"];
+}

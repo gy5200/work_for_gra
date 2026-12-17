@@ -1,0 +1,31 @@
+digraph G {
+  graph [rankdir=TB bgcolor=white pad=0.12 nodesep=0.30 ranksep=0.26 splines=true fontname="Noto Serif CJK SC"];
+  node [shape=box style=filled fillcolor=white color=black fontcolor=black fontname="Noto Serif CJK SC" fontsize=13 penwidth=1.1];
+  edge [color=black fontcolor=black fontname="Noto Serif CJK SC" fontsize=11 penwidth=1.0 arrowsize=0.65];
+  a [label="轮次开始：\n加载树模型并校验", shape=ellipse];
+  d0 [label="校验通过？", shape=diamond];
+  x1 [label="校验失败：拒绝执行剪枝\n或回退到完整重替换"];
+  d1 [label="门控调用数过少？\n（不满足成本启用条件）", shape=diamond];
+  x2 [label="不启用门控，\n执行完整重替换"];
+  b [label="目标节点到达后置门控"];
+  d2 [label="预热未满Nw次？", shape=diamond];
+  x3 [label="只统计中位数，\n继续完整搜索"];
+  c [label="读取37维特征，\n树模型推理得到概率"];
+  y1 [label="跳过剩余深度搜索"];
+  d4 [label="概率低于阈值？", shape=diamond];
+  y2 [label="执行剩余深度搜索"];
+  z [label="网络更新并输出统计"];
+  a -> d0;
+  d0 -> x1 [label="否"];
+  d0 -> d1 [label="是"];
+  d1 -> x2 [label="是"];
+  d1 -> b [label="否"];
+  b -> d2;
+  d2 -> x3 [label="是"];
+  d2 -> c [label="否"];
+  c -> d4;
+  d4 -> y1 [label="是"];
+  d4 -> y2 [label="否"];
+  y1 -> z;
+  y2 -> z;
+}

@@ -1,0 +1,22 @@
+digraph G {
+  graph [rankdir=TB bgcolor=white pad=0.12 nodesep=0.30 ranksep=0.26 splines=true fontname="Noto Serif CJK SC"];
+  node [shape=box style=filled fillcolor=white color=black fontcolor=black fontname="Noto Serif CJK SC" fontsize=13 penwidth=1.1 margin="0.12,0.055"];
+  edge [color=black fontcolor=black fontname="Noto Serif CJK SC" fontsize=11 penwidth=1.0 arrowsize=0.65];
+  a [label="遍历与或非图的目标节点" shape=ellipse];
+  f [label="采集上下文特征
+（最大无扇出锥外部引用、传递扇出遍历等）"];
+  m [label="机器学习模型一次性评分"];
+  d [shape=diamond margin="0.02,0.02" label="评分低于阈值？"];
+  e [label="跳过该节点的全部搜索"];
+  g [label="执行完整搜索阶梯"];
+  h [label="更新网络"];
+  k [label="下一节点"];
+  n [label="决策点在搜索之前，上下文特征采集开销大" style="dashed,filled" penwidth=0.9 fontsize=12];
+  a -> f -> m -> d;
+  d -> e [label="是"];
+  d -> g [label="否"];
+  e -> k;
+  g -> h -> k;
+  f -> n [style=dashed arrowhead=none];
+  {rank=same; e; g;}
+}

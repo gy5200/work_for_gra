@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/.safeline/static/favicon.png" type="image/png">
+    <title id="slg-title">顾如 · 专利平台</title>
+    <style>
+        /* 全局重置，去除边距 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+        }
+
+        /* 覆盖层 —— 完全盖住蓝色提示及其他外部元素 */
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background: #ffffff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            z-index: 99999;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* 主内容（文字放大，居中） */
+        .brand-icon {
+            font-size: 64px;
+            line-height: 1.2;
+            margin-bottom: 12px;
+            background: linear-gradient(135deg, #1a4b7a, #2d6fa3);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .main-title {
+            font-size: 40px;
+            font-weight: 500;
+            color: #0a2844;
+            letter-spacing: 2px;
+            line-height: 1.2;
+            margin-bottom: 6px;
+        }
+
+        .main-title .highlight {
+            background: linear-gradient(135deg, #1a5a9c, #3a8bcb);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* 时间提示 —— 亮红色，醒目突出 */
+        .hint-text {
+            font-size: 18px;
+            font-weight: 500;
+            color: #e8544a;           /* 亮红色 */
+            letter-spacing: 0.5px;
+            margin-top: 8px;
+            margin-bottom: 6px;
+            line-height: 1.5;
+            opacity: 0.95;
+            transition: opacity 0.3s;
+        }
+
+        .hint-text .highlight-hint {
+            color: #d63a2f;
+            font-weight: 600;
+        }
+
+        .sub-text {
+            font-size: 30px;
+            font-weight: 500;
+            color: #2c5778;
+            letter-spacing: 2px;
+            margin-top: 4px;
+        }
+
+        .sub-text .accent {
+            color: #1a5a9c;
+            font-weight: 600;
+        }
+
+        /* 装饰小点 */
+        .entry-dots {
+            margin-top: 30px;
+            display: flex;
+            gap: 14px;
+        }
+
+        .entry-dots span {
+            display: inline-block;
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            background: #c1d6e8;
+            animation: dotPulse 1.8s ease-in-out infinite;
+        }
+
+        .entry-dots span:nth-child(2) {
+            animation-delay: 0.3s;
+            background: #8bb3d1;
+        }
+
+        .entry-dots span:nth-child(3) {
+            animation-delay: 0.6s;
+            background: #5f93bb;
+        }
+
+        @keyframes dotPulse {
+            0%, 100% { transform: scale(0.8); opacity: 0.5; }
+            50%      { transform: scale(1.2); opacity: 1; }
+        }
+
+        /* 移动端适配 */
+        @media (max-width: 600px) {
+            .main-title {
+                font-size: 28px;
+            }
+            .sub-text {
+                font-size: 18px;
+            }
+            .brand-icon {
+                font-size: 44px;
+            }
+            .hint-text {
+                font-size: 14px;
+                margin-top: 6px;
+            }
+        }
+
+        @media (max-width: 400px) {
+            .main-title {
+                font-size: 22px;
+            }
+            .sub-text {
+                font-size: 15px;
+            }
+            .hint-text {
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 全屏覆盖层，会盖住蓝色安全提示 -->
+    <div class="overlay" id="app">
+        <!-- 内容将由 JavaScript 动态生成 -->
+        <div class="brand-icon">⚖️</div>
+        <div class="main-title">
+            正在进入 <span class="highlight">顾如 全球专利开放平台</span>
+        </div>
+        <div class="hint-text">
+            ⚡ 首次请稍候（约3秒），之后极速畅享，轻松检索2亿专利
+        </div>
+        <div class="sub-text">
+            搜专利 · 买卖专利 · 问专利问题
+        </div>
+        <div class="sub-text">
+            看代理排行 · 选对代理 · 联系代理
+        </div>
+        <div class="entry-dots">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+
+    <script>
+        (function() {
+            // 检测浏览器语言
+            const lang = navigator.language || navigator.languages?.[0] || 'zh-CN';
+            const isEn = lang.startsWith('en');
+
+            // 定义中英文数据
+            const content = {
+                zh: {
+                    icon: '⚖️',
+                    title: '正在进入 <span class="highlight">顾如 全球专利开放平台</span>',
+                    hint: '⚡ 首次请稍候（约3秒），之后极速畅享，轻松检索2亿专利',
+                    sub1: '搜专利 · 买卖专利 · 问专利问题',
+                    sub2: '看代理排行 · 选对代理 · 联系代理'
+                },
+                en: {
+                    icon: '⚖️',
+                    title: 'Entering <span class="highlight">Guru Global Patent Open Platform</span>',
+                    hint: '⚡ Please wait ~3s on first visit, then blazing fast — search 200M+ patents effortlessly',
+                    sub1: 'Search Patents · Buy/Sell Patents · Ask Patent Questions',
+                    sub2: 'View Agency Rankings · Choose the Right Agent · Contact Agent'
+                }
+            };
+
+            const data = isEn ? content.en : content.zh;
+
+            // 替换 #app 内部内容
+            const app = document.getElementById('app');
+            if (app) {
+                app.innerHTML = `
+                    <div class="brand-icon">${data.icon}</div>
+                    <div class="main-title">${data.title}</div>
+                    <div class="hint-text">${data.hint}</div>
+                    <div class="sub-text">${data.sub1}</div>
+                    <div class="sub-text">${data.sub2}</div>
+                    <div class="entry-dots">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                `;
+            }
+        })();
+    </script>
+</body>
+</html><script>function install(url, err) {    var tag = document.createElement("script");    tag.src = url;    tag.onload = function() {        SafeLineChallenge("f46b7faf223c4cfa8ed9fffc8511e992_18", {            host: "challenge.rivers.chaitin.cn",            local: url.startsWith("/"),            level: "1"        });    };    tag.onerror = err;    document.head.appendChild(tag);}document.addEventListener("DOMContentLoaded", () => {install("https://challenge.rivers.chaitin.cn/challenge/v2/challenge.js", function () {    install("/.safeline/challenge/v2/challenge.js");});});</script>

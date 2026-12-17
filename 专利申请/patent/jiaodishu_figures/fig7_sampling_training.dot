@@ -1,0 +1,23 @@
+digraph G {
+  graph [rankdir=TB bgcolor=white pad=0.12 nodesep=0.30 ranksep=0.22 splines=true fontname="Noto Serif CJK SC"];
+  node [shape=box style=filled fillcolor=white color=black fontcolor=black fontname="Noto Serif CJK SC" fontsize=13 penwidth=1.1 margin="0.12,0.055"];
+  edge [color=black fontcolor=black fontname="Noto Serif CJK SC" fontsize=11 penwidth=1.0 arrowsize=0.65];
+  subgraph cluster_s {
+    style=solid penwidth=1.0 color="#707070" fontsize=13 margin=10 label="采样（真实改写遍历）";
+    a1 [label="处理目标节点"];
+    a2 [label="到达门控：保存输入快照"];
+    a3 [label="继续完整搜索，不跳过，命中则更新网络"];
+    a4 [label="记录实际增益、候选增益、首次命中阶段、\n应用结果、剩余耗时，写入前置门控和后置门控样本"];
+    a1 -> a2 -> a3 -> a4;
+    a4 -> a1 [label="下一节点" constraint=false style=dashed];
+  }
+  subgraph cluster_t {
+    style=solid penwidth=1.0 color="#707070" fontsize=13 margin=10 label="训练与导出";
+    t1 [label="按设计划分训练集、验证集、测试集"];
+    t2 [label="训练轻量树模型（固定轮数、负样本封顶）"];
+    t3 [label="验证集扫描阈值（增益召回率不低于 98%、误剪率不高于 1%）"];
+    t4 [label="导出树模型文件及模型清单"];
+    t1 -> t2 -> t3 -> t4;
+  }
+  a4 -> t1 [label="样本"];
+}

@@ -1,0 +1,25 @@
+# resub runtime comparison at K = 9 (seconds, from runtime.log timing tables)
+# 13 design pairs (same set as resub_ml_filtered.rpt); delta = cut − no-cut (negative = cut faster); speedup = no-cut / cut
+
+design                         cut_s   nocut_s     delta   speedup
+biriscv_core_cut†                0.52      5.84     -5.32    11.23x
+epfl_arith_div_cut               0.06      0.14     -0.08     2.33x
+epfl_arith_hyp_cut               0.09      0.27     -0.18     3.00x
+epfl_arith_log2_cut              0.10      0.12     -0.02     1.20x
+epfl_arith_sqrt_cut              0.04      0.08     -0.04     2.00x
+epfl_rc_mem_ctrl_cut             0.32      0.29     +0.03     0.91x
+opencores_sdcard_fifo_cut        0.94      2.42     -1.48     2.57x
+opencores_tiny_aes_128_cut       2.07      4.59     -2.52     2.22x
+opencores_tiny_aes_192_cut       2.47      5.03     -2.56     2.04x
+opencores_tiny_aes_256_cut       2.90      5.23     -2.33     1.80x
+opencores_vga_lcd_cut            0.80      1.34     -0.54     1.68x
+picorv32_default_cut†            0.06      1.18     -1.12    19.67x
+sha256_default_cut†              0.07      1.18     -1.11    16.86x
+
+# summary: cut faster in 12/13, slower in 1/13, equal in 0/13
+# median speedup among pairs with both runtimes > 0: 2.22x
+
+# † operator differs between versions (not directly comparable):
+#   biriscv_core_cut: cut uses resub_ml, no-cut uses resub
+#   picorv32_default_cut: cut uses resub_ml, no-cut uses resub
+#   sha256_default_cut: cut uses resub_ml, no-cut uses resub

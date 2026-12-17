@@ -1,0 +1,759 @@
+{
+ "designsAll": 31,
+ "designsFiltered": 13,
+ "K9": {
+  "allDesigns": 31,
+  "allWithPruning": 13,
+  "allBypassed": 18,
+  "allCalls": 481759,
+  "allPruned": 422413,
+  "allApplied": 11760,
+  "allNodes": 1359914,
+  "allCuts": 1359852,
+  "calls": 481759,
+  "pruned": 422413,
+  "applied": 11287,
+  "nodes": 1305806,
+  "cuts": 1305744,
+  "passCutS": 10.17,
+  "allPruneRatio": 87.68139256350167,
+  "pruneRatio": 87.68139256350167,
+  "allApplyRatio": 2.4410545521723517,
+  "applyRatio": 2.342872681153855,
+  "reachRatio": 36.8953638691811,
+  "medianPrunePct": 83.89,
+  "minPrunePct": 69.93,
+  "maxPrunePct": 99.34
+ },
+ "K12": {
+  "allDesigns": 31,
+  "allWithPruning": 13,
+  "allBypassed": 18,
+  "allCalls": 509207,
+  "allPruned": 473020,
+  "allApplied": 4745,
+  "allNodes": 1346303,
+  "allCuts": 1346248,
+  "calls": 509207,
+  "pruned": 473020,
+  "applied": 4630,
+  "nodes": 1292791,
+  "cuts": 1292738,
+  "passCutS": 15.03,
+  "allPruneRatio": 92.8934598306779,
+  "pruneRatio": 92.8934598306779,
+  "allApplyRatio": 0.9318410783826617,
+  "applyRatio": 0.9092569426578976,
+  "reachRatio": 39.389806751251996,
+  "medianPrunePct": 90.28,
+  "minPrunePct": 82.9,
+  "maxPrunePct": 99.43
+ },
+ "rtK9": {
+  "rows": [
+   {
+    "design": "biriscv_core",
+    "dagger": true,
+    "cutS": 0.52,
+    "nocutS": 5.84,
+    "deltaS": -5.32,
+    "speedup": 11.23
+   },
+   {
+    "design": "epfl_arith_div",
+    "dagger": false,
+    "cutS": 0.06,
+    "nocutS": 0.14,
+    "deltaS": -0.08,
+    "speedup": 2.33
+   },
+   {
+    "design": "epfl_arith_hyp",
+    "dagger": false,
+    "cutS": 0.09,
+    "nocutS": 0.27,
+    "deltaS": -0.18,
+    "speedup": 3
+   },
+   {
+    "design": "epfl_arith_log2",
+    "dagger": false,
+    "cutS": 0.1,
+    "nocutS": 0.12,
+    "deltaS": -0.02,
+    "speedup": 1.2
+   },
+   {
+    "design": "epfl_arith_sqrt",
+    "dagger": false,
+    "cutS": 0.04,
+    "nocutS": 0.08,
+    "deltaS": -0.04,
+    "speedup": 2
+   },
+   {
+    "design": "epfl_rc_mem_ctrl",
+    "dagger": false,
+    "cutS": 0.32,
+    "nocutS": 0.29,
+    "deltaS": 0.03,
+    "speedup": 0.91
+   },
+   {
+    "design": "opencores_sdcard_fifo",
+    "dagger": false,
+    "cutS": 0.94,
+    "nocutS": 2.42,
+    "deltaS": -1.48,
+    "speedup": 2.57
+   },
+   {
+    "design": "opencores_tiny_aes_128",
+    "dagger": false,
+    "cutS": 2.07,
+    "nocutS": 4.59,
+    "deltaS": -2.52,
+    "speedup": 2.22
+   },
+   {
+    "design": "opencores_tiny_aes_192",
+    "dagger": false,
+    "cutS": 2.47,
+    "nocutS": 5.03,
+    "deltaS": -2.56,
+    "speedup": 2.04
+   },
+   {
+    "design": "opencores_tiny_aes_256",
+    "dagger": false,
+    "cutS": 2.9,
+    "nocutS": 5.23,
+    "deltaS": -2.33,
+    "speedup": 1.8
+   },
+   {
+    "design": "opencores_vga_lcd",
+    "dagger": false,
+    "cutS": 0.8,
+    "nocutS": 1.34,
+    "deltaS": -0.54,
+    "speedup": 1.68
+   },
+   {
+    "design": "picorv32_default",
+    "dagger": true,
+    "cutS": 0.06,
+    "nocutS": 1.18,
+    "deltaS": -1.12,
+    "speedup": 19.67
+   },
+   {
+    "design": "sha256_default",
+    "dagger": true,
+    "cutS": 0.07,
+    "nocutS": 1.18,
+    "deltaS": -1.11,
+    "speedup": 16.86
+   }
+  ],
+  "n": 13,
+  "nCtl": 10,
+  "cutS": 10.44,
+  "nocutS": 27.71,
+  "ctlCutS": 9.79,
+  "ctlNocutS": 19.51,
+  "medianSpeedup": 2.22,
+  "medianSpeedupCtl": 2.02,
+  "faster": 12,
+  "slower": 1,
+  "minSpeedup": 0.91,
+  "maxSpeedup": 19.67,
+  "totalSpeedup": 2.65,
+  "totalCutPct": -62.32,
+  "ctlSpeedup": 1.99,
+  "ctlCutPct": -49.82
+ },
+ "rtK12": {
+  "rows": [
+   {
+    "design": "biriscv_core",
+    "dagger": true,
+    "cutS": 1.78,
+    "nocutS": 7.72,
+    "deltaS": -5.94,
+    "speedup": 4.34
+   },
+   {
+    "design": "epfl_arith_div",
+    "dagger": false,
+    "cutS": 0.12,
+    "nocutS": 0.3,
+    "deltaS": -0.18,
+    "speedup": 2.5
+   },
+   {
+    "design": "epfl_arith_hyp",
+    "dagger": false,
+    "cutS": 0.11,
+    "nocutS": 0.31,
+    "deltaS": -0.2,
+    "speedup": 2.82
+   },
+   {
+    "design": "epfl_arith_log2",
+    "dagger": false,
+    "cutS": 0.22,
+    "nocutS": 0.31,
+    "deltaS": -0.09,
+    "speedup": 1.41
+   },
+   {
+    "design": "epfl_arith_sqrt",
+    "dagger": false,
+    "cutS": 0.08,
+    "nocutS": 0.17,
+    "deltaS": -0.09,
+    "speedup": 2.12
+   },
+   {
+    "design": "epfl_rc_mem_ctrl",
+    "dagger": false,
+    "cutS": 0.58,
+    "nocutS": 0.85,
+    "deltaS": -0.27,
+    "speedup": 1.47
+   },
+   {
+    "design": "opencores_sdcard_fifo",
+    "dagger": false,
+    "cutS": 1.33,
+    "nocutS": 4.64,
+    "deltaS": -3.31,
+    "speedup": 3.49
+   },
+   {
+    "design": "opencores_tiny_aes_128",
+    "dagger": false,
+    "cutS": 2.93,
+    "nocutS": 7.69,
+    "deltaS": -4.76,
+    "speedup": 2.62
+   },
+   {
+    "design": "opencores_tiny_aes_192",
+    "dagger": false,
+    "cutS": 3.3,
+    "nocutS": 7.93,
+    "deltaS": -4.63,
+    "speedup": 2.4
+   },
+   {
+    "design": "opencores_tiny_aes_256",
+    "dagger": false,
+    "cutS": 3.99,
+    "nocutS": 8.41,
+    "deltaS": -4.42,
+    "speedup": 2.11
+   },
+   {
+    "design": "opencores_vga_lcd",
+    "dagger": false,
+    "cutS": 0.71,
+    "nocutS": 2.94,
+    "deltaS": -2.23,
+    "speedup": 4.14
+   },
+   {
+    "design": "picorv32_default",
+    "dagger": true,
+    "cutS": 0.09,
+    "nocutS": 1.29,
+    "deltaS": -1.2,
+    "speedup": 14.33
+   },
+   {
+    "design": "sha256_default",
+    "dagger": true,
+    "cutS": 0.09,
+    "nocutS": 1.25,
+    "deltaS": -1.16,
+    "speedup": 13.89
+   }
+  ],
+  "n": 13,
+  "nCtl": 10,
+  "cutS": 15.33,
+  "nocutS": 43.81,
+  "ctlCutS": 13.37,
+  "ctlNocutS": 33.55,
+  "medianSpeedup": 2.62,
+  "medianSpeedupCtl": 2.45,
+  "faster": 13,
+  "slower": 0,
+  "minSpeedup": 1.41,
+  "maxSpeedup": 14.33,
+  "totalSpeedup": 2.86,
+  "totalCutPct": -65.01,
+  "ctlSpeedup": 2.51,
+  "ctlCutPct": -60.15
+ },
+ "area": {
+  "rows": [
+   {
+    "design": "biriscv_core",
+    "nocut": 7660,
+    "cut": 7700,
+    "delta": 0.5221932114882507
+   },
+   {
+    "design": "epfl_arith_hyp",
+    "nocut": 17000,
+    "cut": 17000,
+    "delta": 0
+   },
+   {
+    "design": "epfl_rc_mem_ctrl",
+    "nocut": 2570,
+    "cut": 2543.86,
+    "delta": -1.0171206225680884
+   },
+   {
+    "design": "epfl_arith_log2",
+    "nocut": 1800,
+    "cut": 1790,
+    "delta": -0.5555555555555556
+   },
+   {
+    "design": "epfl_arith_sqrt",
+    "nocut": 2650,
+    "cut": 2650,
+    "delta": 0
+   },
+   {
+    "design": "sha256_default",
+    "nocut": 1770,
+    "cut": 1800,
+    "delta": 1.694915254237288
+   },
+   {
+    "design": "opencores_tiny_aes_192",
+    "nocut": 19200,
+    "cut": 19300,
+    "delta": 0.5208333333333333
+   },
+   {
+    "design": "opencores_tiny_aes_128",
+    "nocut": 16600,
+    "cut": 16600,
+    "delta": 0
+   },
+   {
+    "design": "opencores_tiny_aes_256",
+    "nocut": 24200,
+    "cut": 24300,
+    "delta": 0.4132231404958678
+   },
+   {
+    "design": "epfl_arith_div",
+    "nocut": 3670,
+    "cut": 4210,
+    "delta": 14.713896457765669
+   },
+   {
+    "design": "picorv32_default",
+    "nocut": 1450,
+    "cut": 1450,
+    "delta": 0
+   },
+   {
+    "design": "opencores_vga_lcd",
+    "nocut": 11600,
+    "cut": 11800,
+    "delta": 1.7241379310344827
+   },
+   {
+    "design": "opencores_sdcard_fifo",
+    "nocut": 14700,
+    "cut": 14700,
+    "delta": 0
+   }
+  ],
+  "n": 13,
+  "down": 2,
+  "same": 5,
+  "up": 6,
+  "upWithin2": 5,
+  "maxUp": 14.713896457765669,
+  "maxDown": -1.0171206225680884,
+  "downList": [
+   {
+    "design": "epfl_rc_mem_ctrl",
+    "nocut": 2570,
+    "cut": 2543.86,
+    "delta": -1.0171206225680884
+   },
+   {
+    "design": "epfl_arith_log2",
+    "nocut": 1800,
+    "cut": 1790,
+    "delta": -0.5555555555555556
+   }
+  ],
+  "upList": [
+   {
+    "design": "biriscv_core",
+    "nocut": 7660,
+    "cut": 7700,
+    "delta": 0.5221932114882507
+   },
+   {
+    "design": "sha256_default",
+    "nocut": 1770,
+    "cut": 1800,
+    "delta": 1.694915254237288
+   },
+   {
+    "design": "opencores_tiny_aes_192",
+    "nocut": 19200,
+    "cut": 19300,
+    "delta": 0.5208333333333333
+   },
+   {
+    "design": "opencores_tiny_aes_256",
+    "nocut": 24200,
+    "cut": 24300,
+    "delta": 0.4132231404958678
+   },
+   {
+    "design": "epfl_arith_div",
+    "nocut": 3670,
+    "cut": 4210,
+    "delta": 14.713896457765669
+   },
+   {
+    "design": "opencores_vga_lcd",
+    "nocut": 11600,
+    "cut": 11800,
+    "delta": 1.7241379310344827
+   }
+  ]
+ },
+ "prune": {
+  "K9": [
+   {
+    "design": "biriscv_core_cut",
+    "K": 9,
+    "N": 2,
+    "nodes": 75217,
+    "cuts": 75180,
+    "calls": 30617,
+    "pruned": 21410,
+    "prunePct": 69.93,
+    "applied": 190,
+    "passS": 0.511
+   },
+   {
+    "design": "epfl_arith_div_cut",
+    "K": 9,
+    "N": 2,
+    "nodes": 40782,
+    "cuts": 40782,
+    "calls": 4601,
+    "pruned": 3986,
+    "prunePct": 86.63,
+    "applied": 6,
+    "passS": 0.057
+   },
+   {
+    "design": "epfl_arith_hyp_cut",
+    "K": 9,
+    "N": 2,
+    "nodes": 82189,
+    "cuts": 82189,
+    "calls": 3006,
+    "pruned": 2164,
+    "prunePct": 71.99,
+    "applied": 402,
+    "passS": 0.064
+   },
+   {
+    "design": "epfl_arith_log2_cut",
+    "K": 9,
+    "N": 2,
+    "nodes": 16888,
+    "cuts": 16888,
+    "calls": 6066,
+    "pruned": 4910,
+    "prunePct": 80.94,
+    "applied": 6,
+    "passS": 0.097
+   },
+   {
+    "design": "epfl_arith_sqrt_cut",
+    "K": 9,
+    "N": 2,
+    "nodes": 19218,
+    "cuts": 19218,
+    "calls": 2258,
+    "pruned": 1851,
+    "prunePct": 81.98,
+    "applied": 0,
+    "passS": 0.036
+   },
+   {
+    "design": "epfl_rc_mem_ctrl_cut",
+    "K": 9,
+    "N": 2,
+    "nodes": 45380,
+    "cuts": 45380,
+    "calls": 18222,
+    "pruned": 13425,
+    "prunePct": 73.67,
+    "applied": 157,
+    "passS": 0.31
+   },
+   {
+    "design": "opencores_sdcard_fifo_cut",
+    "K": 9,
+    "N": 2,
+    "nodes": 207038,
+    "cuts": 207019,
+    "calls": 104459,
+    "pruned": 103768,
+    "prunePct": 99.34,
+    "applied": 20,
+    "passS": 0.894
+   },
+   {
+    "design": "opencores_tiny_aes_128_cut",
+    "K": 9,
+    "N": 2,
+    "nodes": 193631,
+    "cuts": 193631,
+    "calls": 72784,
+    "pruned": 61745,
+    "prunePct": 84.83,
+    "applied": 2722,
+    "passS": 2.031
+   },
+   {
+    "design": "opencores_tiny_aes_192_cut",
+    "K": 9,
+    "N": 2,
+    "nodes": 220118,
+    "cuts": 220118,
+    "calls": 82577,
+    "pruned": 69277,
+    "prunePct": 83.89,
+    "applied": 3674,
+    "passS": 2.424
+   },
+   {
+    "design": "opencores_tiny_aes_256_cut",
+    "K": 9,
+    "N": 2,
+    "nodes": 269776,
+    "cuts": 269776,
+    "calls": 100230,
+    "pruned": 85427,
+    "prunePct": 85.23,
+    "applied": 4041,
+    "passS": 2.84
+   },
+   {
+    "design": "opencores_vga_lcd_cut",
+    "K": 9,
+    "N": 2,
+    "nodes": 103343,
+    "cuts": 103343,
+    "calls": 44214,
+    "pruned": 43519,
+    "prunePct": 98.43,
+    "applied": 19,
+    "passS": 0.787
+   },
+   {
+    "design": "picorv32_default_cut",
+    "K": 9,
+    "N": 2,
+    "nodes": 15858,
+    "cuts": 15855,
+    "calls": 6571,
+    "pruned": 5841,
+    "prunePct": 88.89,
+    "applied": 23,
+    "passS": 0.056
+   },
+   {
+    "design": "sha256_default_cut",
+    "K": 9,
+    "N": 2,
+    "nodes": 16368,
+    "cuts": 16365,
+    "calls": 6154,
+    "pruned": 5090,
+    "prunePct": 82.71,
+    "applied": 27,
+    "passS": 0.061
+   }
+  ],
+  "K12": [
+   {
+    "design": "biriscv_core_cut",
+    "K": 12,
+    "N": 2,
+    "nodes": 74716,
+    "cuts": 74706,
+    "calls": 31486,
+    "pruned": 27050,
+    "prunePct": 85.91,
+    "applied": 89,
+    "passS": 1.771
+   },
+   {
+    "design": "epfl_arith_div_cut",
+    "K": 12,
+    "N": 2,
+    "nodes": 40773,
+    "cuts": 40773,
+    "calls": 4751,
+    "pruned": 4488,
+    "prunePct": 94.46,
+    "applied": 9,
+    "passS": 0.112
+   },
+   {
+    "design": "epfl_arith_hyp_cut",
+    "K": 12,
+    "N": 2,
+    "nodes": 81766,
+    "cuts": 81766,
+    "calls": 2872,
+    "pruned": 2381,
+    "prunePct": 82.9,
+    "applied": 50,
+    "passS": 0.086
+   },
+   {
+    "design": "epfl_arith_log2_cut",
+    "K": 12,
+    "N": 2,
+    "nodes": 16877,
+    "cuts": 16877,
+    "calls": 5814,
+    "pruned": 5095,
+    "prunePct": 87.63,
+    "applied": 9,
+    "passS": 0.219
+   },
+   {
+    "design": "epfl_arith_sqrt_cut",
+    "K": 12,
+    "N": 2,
+    "nodes": 19218,
+    "cuts": 19218,
+    "calls": 2323,
+    "pruned": 2066,
+    "prunePct": 88.94,
+    "applied": 4,
+    "passS": 0.073
+   },
+   {
+    "design": "epfl_rc_mem_ctrl_cut",
+    "K": 12,
+    "N": 2,
+    "nodes": 44725,
+    "cuts": 44723,
+    "calls": 19431,
+    "pruned": 16639,
+    "prunePct": 85.63,
+    "applied": 266,
+    "passS": 0.573
+   },
+   {
+    "design": "opencores_sdcard_fifo_cut",
+    "K": 12,
+    "N": 2,
+    "nodes": 206962,
+    "cuts": 206944,
+    "calls": 116857,
+    "pruned": 116194,
+    "prunePct": 99.43,
+    "applied": 16,
+    "passS": 1.28
+   },
+   {
+    "design": "opencores_tiny_aes_128_cut",
+    "K": 12,
+    "N": 2,
+    "nodes": 190774,
+    "cuts": 190774,
+    "calls": 73915,
+    "pruned": 66730,
+    "prunePct": 90.28,
+    "applied": 837,
+    "passS": 2.889
+   },
+   {
+    "design": "opencores_tiny_aes_192_cut",
+    "K": 12,
+    "N": 2,
+    "nodes": 216327,
+    "cuts": 216327,
+    "calls": 84862,
+    "pruned": 76722,
+    "prunePct": 90.41,
+    "applied": 1606,
+    "passS": 3.243
+   },
+   {
+    "design": "opencores_tiny_aes_256_cut",
+    "K": 12,
+    "N": 2,
+    "nodes": 265438,
+    "cuts": 265438,
+    "calls": 102879,
+    "pruned": 93040,
+    "prunePct": 90.44,
+    "applied": 1651,
+    "passS": 3.918
+   },
+   {
+    "design": "opencores_vga_lcd_cut",
+    "K": 12,
+    "N": 2,
+    "nodes": 103266,
+    "cuts": 103266,
+    "calls": 50462,
+    "pruned": 50113,
+    "prunePct": 99.31,
+    "applied": 38,
+    "passS": 0.694
+   },
+   {
+    "design": "picorv32_default_cut",
+    "K": 12,
+    "N": 2,
+    "nodes": 15810,
+    "cuts": 15810,
+    "calls": 7352,
+    "pruned": 6910,
+    "prunePct": 93.99,
+    "applied": 15,
+    "passS": 0.087
+   },
+   {
+    "design": "sha256_default_cut",
+    "K": 12,
+    "N": 2,
+    "nodes": 16139,
+    "cuts": 16116,
+    "calls": 6203,
+    "pruned": 5592,
+    "prunePct": 90.15,
+    "applied": 40,
+    "passS": 0.083
+   }
+  ]
+ }
+}

@@ -1,0 +1,21 @@
+digraph G {
+  graph [rankdir=TB bgcolor=white pad=0.12 nodesep=0.30 ranksep=0.26 splines=true fontname="Noto Serif CJK SC"];
+  node [shape=box style=filled fillcolor=white color=black fontcolor=black fontname="Noto Serif CJK SC" fontsize=13 penwidth=1.1 margin="0.12,0.055"];
+  edge [color=black fontcolor=black fontname="Noto Serif CJK SC" fontsize=11 penwidth=1.0 arrowsize=0.65];
+  a [label="到达后置门控的割"];
+  g1 [label="第一级：免费中间状态特征，模型 D"];
+  d1 [shape=diamond margin="0.02,0.02" label="低收益？"];
+  run [label="执行剩余深度搜索"];
+  cx [label="采集上下文特征（最大无扇出锥外部引用、\n侧输入扇出、主输出扇出）"];
+  g2 [label="第二级：上下文特征，模型 C"];
+  d2 [shape=diamond margin="0.02,0.02" label="低收益？"];
+  skip [label="跳过剩余深度搜索"];
+  a -> g1 -> d1;
+  d1 -> run [label="否  "];
+  d1 -> cx [label="是  "];
+  cx -> g2 -> d2;
+  d2 -> run [label="否  "];
+  d2 -> skip [label="是  "];
+  {rank=same; d1; run;}
+  {rank=same; d2; skip;}
+}

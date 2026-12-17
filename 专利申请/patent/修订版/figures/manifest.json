@@ -1,0 +1,86 @@
+{
+ "fig1_prior_resub_pipeline": {
+  "file": "fig1_prior_resub_pipeline.png",
+  "dpi": 300,
+  "width": 1422,
+  "height": 2582
+ },
+ "fig2_prior_ml_decision": {
+  "file": "fig2_prior_ml_decision.png",
+  "dpi": 300,
+  "width": 1748,
+  "height": 2005
+ },
+ "fig3_method_flow": {
+  "file": "fig3_method_flow.png",
+  "dpi": 300,
+  "width": 2164,
+  "height": 2650
+ },
+ "fig4_system_architecture": {
+  "file": "fig4_system_architecture.png",
+  "dpi": 300,
+  "width": 1232,
+  "height": 2540
+ },
+ "fig5_late_gate_position": {
+  "file": "fig5_late_gate_position.png",
+  "dpi": 300,
+  "width": 1200,
+  "height": 2510
+ },
+ "fig6_warmup_normalization": {
+  "file": "fig6_warmup_normalization.png",
+  "dpi": 300,
+  "width": 1858,
+  "height": 1490
+ },
+ "fig7_sampling_training": {
+  "file": "fig7_sampling_training.png",
+  "dpi": 300,
+  "width": 1537,
+  "height": 2186
+ },
+ "fig8_online_decision": {
+  "file": "fig8_online_decision.png",
+  "dpi": 300,
+  "width": 2133,
+  "height": 2465
+ },
+ "fig9_cascade_gate": {
+  "file": "fig9_cascade_gate.png",
+  "dpi": 300,
+  "width": 1500,
+  "height": 2098
+ },
+ "fig_prune_k12": {
+  "file": "fig_prune_k12.png",
+  "dpi": 300,
+  "width": 1950,
+  "height": 2209
+ },
+ "fig_prune_k9": {
+  "file": "fig_prune_k9.png",
+  "dpi": 300,
+  "width": 1950,
+  "height": 2209
+ },
+ "fig_rt_k12": {
+  "file": "fig_rt_k12.png",
+  "dpi": 300,
+  "width": 1950,
+  "height": 2267
+ },
+ "fig_rt_k9": {
+  "file": "fig_rt_k9.png",
+  "dpi": 300,
+  "width": 1950,
+  "height": 2267
+ },
+ "fig_area": {
+  "file": "fig_area.png",
+  "dpi": 300,
+  "width": 1950,
+  "height": 2267
+ }
+}

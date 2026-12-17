@@ -1,0 +1,30 @@
+digraph G {
+  graph [rankdir=TB bgcolor=white pad=0.12 nodesep=0.30 ranksep=0.22 splines=true fontname="Noto Serif CJK SC"];
+  node [shape=box style=filled fillcolor=white color=black fontcolor=black fontname="Noto Serif CJK SC" fontsize=13 penwidth=1.1 margin="0.12,0.055"];
+  edge [color=black fontcolor=black fontname="Noto Serif CJK SC" fontsize=11 penwidth=1.0 arrowsize=0.65];
+  s1 [label="S1：获取待优化的与或非图" shape=ellipse];
+  s2 [label="S2：对目标节点执行重替换搜索的前序阶段
+（割生成、最大无扇出锥计算、除子收集、真值表仿真、
+常量和等价除子检查、单除子分类、单节点替换搜索）"];
+  d1 [shape=diamond margin="0.02,0.02" label="浅层搜索命中？"];
+  s3 [label="S3：进入后置门控，采集已算出的中间状态特征，
+用前 N 个门控调用的统计量因果归一化"];
+  s5 [label="S4：轻量树模型输出剩余深度搜索
+产生正的实际节点增益的概率"];
+  d2 [shape=diamond margin="0.02,0.02" label="低于阈值且满足
+成本启用条件？"];
+  skip [label="跳过剩余深度搜索"];
+  s7 [label="S5：执行多节点组合深度搜索"];
+  s8 [label="S6：对替换图更新网络，处理下一个节点"];
+  s9 [label="输出功能等价的优化网表" shape=ellipse];
+  s1 -> s2 -> d1;
+  d1 -> s8 [label="是"];
+  d1 -> s3 [label="否"];
+  s3 -> s5 -> d2;
+  d2 -> skip [label="是"];
+  d2 -> s7 [label="否"];
+  skip -> s8;
+  s7 -> s8;
+  s8 -> s9;
+  {rank=same; skip; s7;}
+}

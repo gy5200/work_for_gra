@@ -1,0 +1,31 @@
+digraph G {
+  graph [rankdir=TB bgcolor=white pad=0.12 nodesep=0.30 ranksep=0.26 splines=true fontname="Noto Serif CJK SC"];
+  node [shape=box style=filled fillcolor=white color=black fontcolor=black fontname="Noto Serif CJK SC" fontsize=13 penwidth=1.1];
+  edge [color=black fontcolor=black fontname="Noto Serif CJK SC" fontsize=11 penwidth=1.0 arrowsize=0.65];
+  subgraph cluster_0 { label="离线训练子系统"; o1; o2; o3; o4; o5; }
+  subgraph cluster_1 { label="在线剪枝子系统"; net_in; r1; r2; r4; r6; net_out; }
+  o1 [label="采样模块\n（真实改写轮次）"];
+  o2 [label="标签生成模块"];
+  o3 [label="训练模块"];
+  o4 [label="阈值选择模块"];
+  o5 [label="模型导出模块"];
+  mf [label="树模型文件及模型清单"];
+  net_in [label="待优化的与反相图", shape=ellipse];
+  r1 [label="重替换搜索模块"];
+  r2 [label="特征提取与在线归一化模块"];
+  r4 [label="树模型推理与剪枝控制模块"];
+  r6 [label="网络更新模块"];
+  net_out [label="优化网表", shape=ellipse];
+  o1 -> o2;
+  o2 -> o3;
+  o3 -> o4;
+  o4 -> o5;
+  o5 -> mf [label="导出"];
+  mf -> r4 [label="加载校验", constraint=false];
+  net_in -> r1;
+  r1 -> r2;
+  r2 -> r4;
+  r4 -> r6;
+  r6 -> net_out;
+  r4 -> r1 [label="剪枝指令", constraint=false];
+}

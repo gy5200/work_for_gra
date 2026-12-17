@@ -1,0 +1,36 @@
+digraph G {
+  graph [rankdir=TB bgcolor=white pad=0.12 nodesep=0.30 ranksep=0.26 splines=true fontname="Noto Serif CJK SC"];
+  node [shape=box style=filled fillcolor=white color=black fontcolor=black fontname="Noto Serif CJK SC" fontsize=13 penwidth=1.1];
+  edge [color=black fontcolor=black fontname="Noto Serif CJK SC" fontsize=11 penwidth=1.0 arrowsize=0.65];
+  subgraph cluster_0 { label="浅层搜索（开销小、成功率高）"; s0; s1; s2; }
+  subgraph cluster_1 { label="深度搜索（主要耗时）"; s3; s4; s5; s6; }
+  n1 [label="生成重汇聚割"];
+  n2 [label="计算最大无扇出锥"];
+  n3 [label="收集除子\n（除子数超上限则不处理该割）"];
+  n4 [label="真值表仿真\n（2K个输入模式）"];
+  s0 [label="常量检查、等价除子检查"];
+  s1 [label="单除子分类"];
+  s2 [label="单节点替换搜索"];
+  s3 [label="三输入组合搜索"];
+  u [label="任一阶段命中：\n用替换图更新网络"];
+  s4 [label="二层除子推导"];
+  s5 [label="双节点替换搜索"];
+  s6 [label="三节点替换搜索"];
+  e2 [label="全部未命中：网络不变"];
+  n1 -> n2;
+  n2 -> n3;
+  n3 -> n4;
+  n4 -> s0;
+  s0 -> s1;
+  s1 -> s2;
+  s2 -> s3;
+  s3 -> s4;
+  s4 -> s5;
+  s5 -> s6;
+  s6 -> e2;
+  s3 -> u;
+  s0 -> u [constraint=false];
+  s2 -> u [constraint=false];
+  s5 -> u [constraint=false];
+  s6 -> u [constraint=false];
+}

@@ -1,0 +1,17 @@
+几何检查通过：9 张流程图的连线和标注均无遮挡
+PowerShell 已绘制 14 张图
+  fig1_prior_resub_pipeline    1422x2582  墨迹范围 x:49~1373 y:84~2533  Word 中缩放 0.95，正文字号约 10.5 磅
+  fig2_prior_ml_decision       1748x2005  墨迹范围 x:49~1699 y:49~1956  Word 中缩放 1.00，正文字号约 11.0 磅
+  fig3_method_flow             2164x2650  墨迹范围 x:109~2125 y:49~2601  Word 中缩放 0.86，正文字号约 9.5 磅
+  fig4_system_architecture     1232x2540  墨迹范围 x:38~1193 y:24~2525  Word 中缩放 0.97，正文字号约 10.7 磅
+  fig5_late_gate_position      1200x2510  墨迹范围 x:63~1137 y:24~2461  Word 中缩放 0.98，正文字号约 10.8 磅
+  fig6_warmup_normalization    1858x1490  墨迹范围 x:49~1809 y:49~1441  Word 中缩放 1.00，正文字号约 11.0 磅
+  fig7_sampling_training       1537x2186  墨迹范围 x:32~1308 y:24~2173  Word 中缩放 1.00，正文字号约 11.0 磅
+  fig8_online_decision         2133x2465  墨迹范围 x:49~2084 y:49~2416  Word 中缩放 0.87，正文字号约 9.6 磅
+  fig9_cascade_gate            1500x2098  墨迹范围 x:49~1451 y:49~2049  Word 中缩放 1.00，正文字号约 11.0 磅
+  fig_prune_k12                1950x2209  墨迹范围 x:44~1857 y:20~2171  Word 中缩放 0.95，正文字号约 11.0 磅
+  fig_prune_k9                 1950x2209  墨迹范围 x:44~1839 y:20~2171  Word 中缩放 0.95，正文字号约 11.0 磅
+  fig_rt_k12                   1950x2267  墨迹范围 x:44~1854 y:20~2221  Word 中缩放 0.95，正文字号约 11.0 磅
+  fig_rt_k9                    1950x2267  墨迹范围 x:44~1904 y:20~2221  Word 中缩放 0.95，正文字号约 11.0 磅
+  fig_area                     1950x2267  墨迹范围 x:44~1874 y:20~2221  Word 中缩放 0.95，正文字号约 11.0 磅
+像素检查通过；已写入 C:\Users\Administrator\Desktop\patent\修订版\figures\manifest.json

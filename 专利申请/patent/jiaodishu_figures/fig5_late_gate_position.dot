@@ -1,0 +1,29 @@
+digraph G {
+  graph [rankdir=TB bgcolor=white pad=0.12 nodesep=0.30 ranksep=0.26 splines=true fontname="Noto Serif CJK SC"];
+  node [shape=box style=filled fillcolor=white color=black fontcolor=black fontname="Noto Serif CJK SC" fontsize=13 penwidth=1.1 margin="0.12,0.055"];
+  edge [color=black fontcolor=black fontname="Noto Serif CJK SC" fontsize=11 penwidth=1.0 arrowsize=0.65];
+  subgraph cluster_shallow {
+    style=solid penwidth=1.0 color="#707070" fontsize=13 margin=10 label="浅层搜索（已完成，不因剪枝而丢失）";
+    n1 [label="割生成、最大无扇出锥计算、除子收集、
+真值表仿真、常量和等价除子检查"];
+    s1 [label="单除子分类（DivsS）"];
+    s2 [label="单节点替换搜索（Divs1）"];
+    n1 -> s1 -> s2;
+  }
+  gate [label="后置门控：读取已算出的中间状态并构造 37 维特征
+（割叶数、最大无扇出锥大小、除子数量、正单边桶/负单边桶/双边桶大小、
+目标节点层级、要求层级、层级裕量、真值表置位数；含比值、对数、
+预热归一化特征），概率低于阈值时跳过剩余深度搜索" fillcolor="#DDDDDD" penwidth=2.2];
+  subgraph cluster_deep {
+    style=solid penwidth=1.0 color="#707070" fontsize=13 margin=10 label="剩余深度搜索（主要耗时）";
+    s3 [label="三输入组合搜索（Divs12）"];
+    s4 [label="二层除子推导（DivsD）"];
+    s5 [label="双节点替换搜索（Divs2）"];
+    s6 [label="三节点替换搜索（Divs3）"];
+    s3 -> s4 -> s5 -> s6;
+  }
+  e2 [label="未命中：网络不变；命中：更新网络"];
+  s2 -> gate [label="未命中"];
+  gate -> s3 [label="概率不低于阈值"];
+  s6 -> e2;
+}

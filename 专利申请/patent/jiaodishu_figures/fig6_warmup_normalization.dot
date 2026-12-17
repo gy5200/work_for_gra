@@ -1,0 +1,13 @@
+digraph G {
+  graph [rankdir=TB bgcolor=white pad=0.12 nodesep=0.30 ranksep=0.26 splines=true fontname="Noto Serif CJK SC"];
+  node [shape=box style=filled fillcolor=white color=black fontcolor=black fontname="Noto Serif CJK SC" fontsize=13 penwidth=1.1 margin="0.12,0.055"];
+  edge [color=black fontcolor=black fontname="Noto Serif CJK SC" fontsize=11 penwidth=1.0 arrowsize=0.65];
+  a [label="遍历开始，预热计数清零" shape=ellipse];
+  b [label="第 1 至 N 个门控调用：只采集 10 个原始量，\n不剪枝，继续完整搜索"];
+  c [label="第 N 个调用结束后：计算并冻结各原始量的中位数"];
+  d [label="后续门控调用：按中位数归一化，参与剪枝判断"];
+  e [label="遍历结束" shape=ellipse];
+  n [label="归一化基准只来自当前设计中当前调用之前的样本，\n不使用未来样本、全设计分位数或测试设计标签" style="dashed,filled" penwidth=0.9 fontsize=12];
+  a -> b -> c -> d -> e;
+  d -> n [style=dashed arrowhead=none];
+}
